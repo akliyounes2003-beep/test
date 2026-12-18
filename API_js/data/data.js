@@ -335,5 +335,59 @@ export const data = [
       },
     ],
     uuid: "550e8400-e29b-41d4-a716-446655440019",
+  },
+  {
+    name: "Salar de Uyuni",
+    location: "Potosi",
+    country: "Bolivia",
+    continent: "South America",
+    is_open_to_public: true,
+    details: [
+      {
+        fun_fact:
+          "After rain, the salt flat can reflect the sky like a giant mirror.",
+      },
+      {
+        description:
+          "The world's largest salt flat, known for its vast white landscape and striking mirror-like reflections.",
+      },
+    ],
+    uuid: "550e8400-e29b-41d4-a716-446655440020",
+  },
+  {
+    name: "Antelope Canyon",
+    location: "Arizona",
+    country: "USA",
+    continent: "North America",
+    is_open_to_public: true,
+    details: [
+      {
+        fun_fact:
+          "Sunlight entering the narrow sandstone passages creates vivid beams and colors.",
+      },
+      {
+        description:
+          "A slot canyon shaped by water and wind, famous for its flowing sandstone walls and dramatic light.",
+      },
+    ],
+    uuid: "550e8400-e29b-41d4-a716-446655440021",
+  },
+  {
+    name: "Zhangjiajie National Forest Park",
+    location: "Hunan",
+    country: "China",
+    continent: "Asia",
+    is_open_to_public: true,
+    details: [
+      {
+        fun_fact:
+          "Its towering sandstone pillars inspired the floating mountains in the film Avatar.",
+      },
+      {
+        description:
+          "A scenic park known for its dramatic sandstone pillars, forested valleys, and mountain trails.",
+      },
+    ],
+    uuid: "550e8400-e29b-41d4-a716-446655440022",
   }
 ];
