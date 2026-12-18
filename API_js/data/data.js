@@ -372,22 +372,5 @@ export const data = [
     ],
     uuid: "550e8400-e29b-41d4-a716-446655440021",
   },
-  {
-    name: "Zhangjiajie National Forest Park",
-    location: "Hunan",
-    country: "China",
-    continent: "Asia",
-    is_open_to_public: true,
-    details: [
-      {
-        fun_fact:
-          "Its towering sandstone pillars inspired the floating mountains in the film Avatar.",
-      },
-      {
-        description:
-          "A scenic park known for its dramatic sandstone pillars, forested valleys, and mountain trails.",
-      },
-    ],
-    uuid: "550e8400-e29b-41d4-a716-446655440022",
-  }
+
 ];
