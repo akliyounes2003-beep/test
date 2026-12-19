@@ -354,23 +354,5 @@ export const data = [
     ],
     uuid: "550e8400-e29b-41d4-a716-446655440020",
   },
-  {
-    name: "Antelope Canyon",
-    location: "Arizona",
-    country: "USA",
-    continent: "North America",
-    is_open_to_public: true,
-    details: [
-      {
-        fun_fact:
-          "Sunlight entering the narrow sandstone passages creates vivid beams and colors.",
-      },
-      {
-        description:
-          "A slot canyon shaped by water and wind, famous for its flowing sandstone walls and dramatic light.",
-      },
-    ],
-    uuid: "550e8400-e29b-41d4-a716-446655440021",
-  },
 
 ];
